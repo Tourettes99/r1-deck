@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R1 Stream Deck</title>
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+    <link rel="stylesheet" href="style.css">
+    <!-- Firebase SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+
+    <script src="firebase-config.js"></script>
+</head>
+
+<body>
+    <div id="login-screen">
+        <h1>R1 Deck</h1>
+        <p>Enter the 4-digit code from your PC app:</p>
+        <input type="text" id="session-input" placeholder="CODE" maxlength="4"
+            style="text-transform:uppercase; text-align:center; font-size: 24px;">
+        <br><br>
+        <button onclick="connectSession()" style="width: 100%; font-size: 18px;">Connect</button>
+    </div>
+
+    <div id="app" class="hidden">
+        <header>
+            <div id="status">Connected</div>
+            <div id="settings-btn" onclick="logout()">❌</div>
+        </header>
+
+        <div id="grid">
+            <!-- Buttons will be injected here -->
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

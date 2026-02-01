@@ -1,0 +1,14 @@
+# Exclude local config with secrets
+r1-stream-deck-server/firebase_config.py
+r1-stream-deck-app/firebase-config.js
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db

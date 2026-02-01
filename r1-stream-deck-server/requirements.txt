@@ -1,0 +1,6 @@
+flask
+keyboard
+pygetwindow
+requests
+sseclient-py
+uiautomation
